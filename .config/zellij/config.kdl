@@ -494,5 +494,5 @@ web_client {
 // Whether to show the current mode's keys in a corner while the bar that would show them is hidden
 // default is true
 // mode_hints_when_bars_hidden false
-theme "tokyo-night-dark"
+theme "rose-pine"
 keybinds preset="unlock-first" secondary="Ctrl Alt"
