@@ -9,6 +9,9 @@ CURRENT_OS=$($HOME/.config/custom_scripts/getCurrentOS.sh)
 CONFIG_ZSH_ROOT=$HOME/.config/zsh
 LOCAL_ZSH_INDEX=$HOME/.config/zsh-local/index.sh
 
+# Sourcind path
+source $CONFIG_ZSH_ROOT/path.sh
+
 export EDITOR="nvim"
 
 # Set history file path and size
@@ -32,8 +35,6 @@ source $CONFIG_ZSH_ROOT/plugins/zsh-autosuggestions.sh
 source $CONFIG_ZSH_ROOT/plugins/fast-syntax-highlighting.sh
 source $CONFIG_ZSH_ROOT/plugins/zsh-better-npm-completion.sh
 
-# Sourcind path
-source $CONFIG_ZSH_ROOT/path.sh
 # Sourcing aliases
 source $CONFIG_ZSH_ROOT/aliases.sh
 
