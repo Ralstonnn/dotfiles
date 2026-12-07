@@ -1,7 +1,7 @@
 theme = catppuccin-mocha.conf
 
-#font-family = "JetBrainsMonoNL NF"
-font-family = "Iosevka Fixed"
+font-family = "JetBrainsMonoNL NF"
+#font-family = "Iosevka Fixed"
 font-size = 14
 
 background-blur = true
